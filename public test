@@ -1,0 +1,7 @@
+git init my-repo
+cd my-repo
+echo "# Test" > README.md
+git add README.md
+git commit -m "Initial commit"
+git remote add origin https://github.com/твой-username/my-repo.git
+git push -u origin main
